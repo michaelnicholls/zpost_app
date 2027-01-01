@@ -3,24 +3,25 @@
  <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
   <asx:values>
    <ATTRIBUTES>
-    <APPLNAME>ZMN_X</APPLNAME>
-    <APPLEXT>zmn_x</APPLEXT>
+    <APPLNAME>ZMN_POSTAPP</APPLNAME>
+    <APPLEXT>zmn_postapp</APPLEXT>
     <SECURITY>X</SECURITY>
     <ORIGLANG>E</ORIGLANG>
     <MODIFLANG>E</MODIFLANG>
-    <TEXT>x</TEXT>
+    <TEXT>post FIori app creation</TEXT>
    </ATTRIBUTES>
    <PAGES>
     <item>
      <ATTRIBUTES>
-      <APPLNAME>ZMN_X</APPLNAME>
-      <PAGEKEY>INDEX.HTM</PAGEKEY>
-      <PAGENAME>index.htm</PAGENAME>
+      <APPLNAME>ZMN_POSTAPP</APPLNAME>
+      <PAGEKEY>INDEX.HTML</PAGEKEY>
+      <PAGENAME>index.html</PAGENAME>
       <MIMETYPE>text/html</MIMETYPE>
       <IS_START_PAGE>X</IS_START_PAGE>
       <LAYOUTLANGU>E</LAYOUTLANGU>
       <VERSION>A</VERSION>
       <LANGU>E</LANGU>
+      <DESCRIPT>start here</DESCRIPT>
      </ATTRIBUTES>
     </item>
    </PAGES>
